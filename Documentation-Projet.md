@@ -1,4 +1,4 @@
-Documentation Projet 👍 
+Documentation Projet
 
 Page 1 sur 2
 Table des matières
